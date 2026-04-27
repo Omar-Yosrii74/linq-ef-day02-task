@@ -12,9 +12,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 1 – RESTRICTION OPERATORS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      RESTRICTION OPERATORS               ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+    
+            Console.WriteLine("║      RESTRICTION OPERATORS     ║");
+         
 
             // 1. Find all products that are out of stock
             Console.WriteLine("\n── Q1: Products Out of Stock ──");
@@ -43,9 +43,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 2 – ELEMENT OPERATORS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("\n╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      ELEMENT OPERATORS                   ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+
+            Console.WriteLine("║      ELEMENT OPERATORS      ║");
+
 
             // 1. Get first Product out of Stock
             Console.WriteLine("\n── Q1: First Product Out of Stock ──");
@@ -74,9 +74,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 3 – AGGREGATE OPERATORS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("\n╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      AGGREGATE OPERATORS                 ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+
+            Console.WriteLine("║      AGGREGATE OPERATORS    ║");
+     
 
             int[] aggArr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
 
@@ -201,9 +201,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 4 – ORDERING OPERATORS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("\n╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      ORDERING OPERATORS                  ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+
+            Console.WriteLine("║      ORDERING OPERATORS     ║");
+
 
             // 1. Sort products by name
             Console.WriteLine("\n── Q1: Products Sorted by Name ──");
@@ -275,9 +275,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 5 – TRANSFORMATION OPERATORS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("\n╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      TRANSFORMATION OPERATORS            ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+
+            Console.WriteLine("║      TRANSFORMATION OPERATORS    ║");
+
 
             // 1. Return just product names
             Console.WriteLine("\n── Q1: Product Names Only ──");
@@ -350,9 +350,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 6 – PARTITIONING OPERATORS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("\n╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      PARTITIONING OPERATORS              ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+
+            Console.WriteLine("║      PARTITIONING OPERATORS      ║");
+
 
             // 1. First 3 orders from customers in Washington
             Console.WriteLine("\n── Q1: First 3 Orders from WA Customers ──");
@@ -391,9 +391,9 @@ namespace LinqAssignment
             // ══════════════════════════════════════════════════════════════
             //  SECTION 7 – QUANTIFIERS
             // ══════════════════════════════════════════════════════════════
-            Console.WriteLine("\n╔══════════════════════════════════════════╗");
-            Console.WriteLine("║      QUANTIFIERS                         ║");
-            Console.WriteLine("╚══════════════════════════════════════════╝");
+
+            Console.WriteLine("║      QUANTIFIERS      ║");
+
 
             // 1. Any word in dictionary contains substring 'ei'
             Console.WriteLine("\n── Q1: Any Word Contains 'ei'? ──");
